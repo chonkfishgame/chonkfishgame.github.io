@@ -1,24 +1,48 @@
 {
   "_help": "Chonkfish live settings. Change a number, commit, and players get it next time they open the game (no App Store review). Keep the same format. Bad values are ignored.",
   "inter": {
-    "minGames": 6,
-    "every": 4,
-    "gapSec": 120,
+    "minGames": 3,
+    "every": 3,
+    "gapSec": 45,
     "trackEvery": 2
   },
   "chest": {
     "runs": 4,
-    "small": [25, 60],
-    "big": [100, 200],
-    "pBig": 0.10,
+    "minWalls": 10,
+    "perDay": 5,
+    "small": [
+      25,
+      60
+    ],
+    "big": [
+      100,
+      200
+    ],
+    "pBig": 0.1,
     "pFish": 0.08,
-    "pHeart": 0.10
+    "pHeart": 0.1
   },
   "tracks": {
-    "order": ["gold", "shark", "mega", "twin"],
-    "gate": [50, 75, 100, 100],
+    "order": [
+      "gold",
+      "shark",
+      "mega",
+      "twin"
+    ],
+    "gate": [
+      50,
+      75,
+      100,
+      100
+    ],
     "ads": 3,
     "pearls": 2500
   },
-  "brag": [100, 250, 500, 750, 1000]
+  "brag": [
+    100,
+    250,
+    500,
+    750,
+    1000
+  ]
 }
